@@ -1,0 +1,52 @@
+# === Data & Outputs (large geospatial / ML artifacts) ===
+data/
+outputs/
+*.gpkg
+*.tif
+*.tiff
+*.geotiff
+*.parquet
+*.feather
+*.nc
+*.hdf
+*.h5
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Virtual Environments ===
+.venv/
+venv/
+env/
+.conda/
+
+# === Secrets & Environment Variables ===
+.env
+.env.*
+!.env.example
+
+# === OS & Editors ===
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
